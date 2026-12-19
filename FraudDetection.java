@@ -1,4 +1,4 @@
-import java .util.Scanner;
+import java.util.Scanner;
 public class FraudDetection {      
 public static void main(String [] args){
 Scanner sc =new Scanner (System.in);
@@ -10,7 +10,7 @@ int amount =sc.nextInt();
 System.out.print("(0-23):");
 int time =sc.nextInt();
 
-System.out.print("country");
+System.out.print("country: ");
 String country = sc.next ();
 
 boolean isFraud = false;
@@ -26,7 +26,7 @@ if(time >= 0 && time <= 6){
 }
 // Final Decision
 if (isFraud) {
-    System.out.println("fraud Alert! tracation Blocked ");
+    System.out.println("Fraud Alert! Transaction Blocked");
 } else { 
     System.out.println("Transaction safe");
 }
