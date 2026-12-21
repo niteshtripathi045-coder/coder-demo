@@ -1,3 +1,12 @@
+# Mission Fraud Zero
+## Tech Used
+- Python (SQLite)
+- Java
+   ## Files
+ - 'database.py': database aur tables banta hai
+ -'test_database.py': database ka tests
+  -'FraudDetection.java' :fraud check ka logic
+  
 ## 🔗 Connect
 
 - GitHub: https://github.com/niteshtripathi045-coder
@@ -10,6 +19,7 @@ The Python database module uses SQLite, included with Python, and creates three
 related tables: `vendors`, `invoices`, and `tax_records`.
 
 Initialize the default database file:
+python database.py
 
 ```bash
 python database.py
